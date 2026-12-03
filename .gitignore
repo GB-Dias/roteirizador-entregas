@@ -1,0 +1,18 @@
+# Saida do Maven (gerada a cada build, nunca vai para o Git)
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Segredos e configuracao local (senha do banco, chaves)
+.env
+*.local.properties
