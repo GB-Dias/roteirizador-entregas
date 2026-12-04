@@ -7,7 +7,7 @@
 
 ## O problema de negócio
 
-A *Distribuidora Alfa* (fictícia) tem um centro de distribuição em Barueri/SP e
+A *Distribuidora Gama* (fictícia) tem um centro de distribuição em Barueri/SP e
 entrega cerca de 30 pedidos por dia em lojas da Grande São Paulo com 4 caminhões
 de capacidades diferentes. Hoje o planejador monta as rotas "no olho" numa
 planilha. Cada km rodado a mais é diesel, pedágio e hora de motorista pagos sem
