@@ -9,7 +9,7 @@ package io.github.gbdias.roteirizador;
 public class Aplicacao {
 
     static String saudacao() {
-        return "Roteirizador de Entregas - Distribuidora Alfa (CD Barueri/SP)";
+        return "Roteirizador de Entregas - Distribuidora Gama (CD Barueri/SP)";
     }
 
     public static void main(String[] args) {
